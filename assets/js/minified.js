@@ -32,10 +32,8 @@ function initSwiper() {
             swiperInstance = new Swiper(".featuresSwiper", {
                  slidesPerView: 1.8,
                 spaceBetween: 15,
-                pagination: {
-                    el: ".swiper-pagination",
-                    clickable: true,
-                },
+                dots:false,
+               
                 breakpoints: {
                     576: {
                         slidesPerView: 1.2
@@ -104,7 +102,7 @@ observer.observe(section);
  const swiper = new Swiper('.swiper', {
   slidesPerView: 3,       // عدد العناصر الافتراضي
   spaceBetween: 0,        // المسافة بين الكروت
-  loop: true,              // للتكرار المستمر
+  loop: false,              // للتكرار المستمر
   breakpoints: {
     992: {
       slidesPerView: 3,
